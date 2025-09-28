@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="https://kit.fontawesome.com/efcd89efa5.js" crossorigin="anonymous"></script>
+    <script src="index.js"></script>
+</head>
+
+<body>
+    <section id="landing">
+        <nav>
+            <div class="nav__container">
+                <div class="nav__title">
+                    <h1>Cinema <span class="gold"> Central</span></h1>
+                </div>
+                <ul class="nav__links">
+                    <li><a href="#landing" class="nav__link">Home</a></li>
+                    <li><a href="#explore" class="nav__link">Contacts</a></li>
+                    <li><a href="#latest__releases" class="nav__link nav__link--primary">Movies</a></li>
+                </ul>
+                
+                <button class="btn__menu" onclick="openMenu()">               
+                    <i class="fas fa-times"></i>                        
+                </button>
+                <div class="menu__backdrop">
+                    <button class="btn__menu btn__menu--close" onclick="closeMenu()">
+                        <i class="fas fa-times"></i>
+                    </button>
+                    <ul class="menu__links">
+                        <li class="menu__list"><a href="#landing" class="menu__link" onclick="closeMenu()">Home</a>
+                        </li>
+                        <li class="menu__list"><a href="#latest__releases" class="menu__link" onclick="closeMenu()">Movies</a>
+                        </li>
+                        <li class="menu__list"><a href="#explore" class="menu__link" onclick="closeMenu()">Explore</a>
+                        </li>
+                    </ul>
+                </div> 
+            </div>        
+        </nav>
+        <header>   
+            <div class="header__container">
+                <div class="header__description">
+                    <h1>America's most awarded online cinema platform</h1>
+                    <h2>Discover your next favorite movie with <span class="gold">Cinema Central</span> </h2>
+                     <a href="#features">
+                    <button class="btn">Browse Movies</button>
+                     </a>
+                </div>
+                <figure class="header__img--wrapper">
+                    <svg class="header__img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><defs><style>.cls-2{fill:#a65c3b}.cls-3{fill:#9e4830}.cls-5{fill:#fff}.cls-7{fill:#f7bb38}.cls-9{fill:#7cc8fb}.cls-10{fill:#a4dfff}.cls-12{fill:#27273d}.cls-13{fill:#27273d}</style></defs><circle cx="256" cy="256" r="256" style="fill:#282d44" id="BULINE"/><g id="Icons"><path class="cls-2" d="M58.94 273.18v142.91h-2.71q-5.59-7-10.71-14.34V273.18z"/><path class="cls-3" d="M45.52 273.18h13.42v11.46H45.52z"/><path class="cls-2" d="M464.64 273.18v131.18q-4.27 6-8.87 11.73h-4.54V273.18z"/><path class="cls-3" d="M451.23 273.18h13.42v11.46h-13.42z"/><path style="fill:#f55b4b" d="M67.73 247.01h375v169.08h-375z"/><rect class="cls-5" x="45.52" y="142.51" width="419.42" height="104.5" rx="10.94"/><path d="M454 142.51H56.46a10.94 10.94 0 0 0-10.94 10.94v82.62A10.94 10.94 0 0 0 56.46 247H454a10.94 10.94 0 0 0 10.94-10.94v-82.61A10.94 10.94 0 0 0 454 142.51zm-18.4 76H71V170.8h364.6z" style="fill:#db1b1b"/><circle class="cls-7" cx="58.94" cy="207.85" r="8.67"/><circle class="cls-7" cx="58.94" cy="182.18" r="8.67"/><circle class="cls-7" cx="448.27" cy="182.18" r="8.67"/><circle class="cls-7" cx="58.94" cy="231.18" r="8.67"/><circle class="cls-7" cx="83.27" cy="231.18" r="8.67"/><circle class="cls-7" cx="107.6" cy="231.18" r="8.67"/><circle class="cls-7" cx="131.94" cy="231.18" r="8.67"/><circle class="cls-7" cx="156.27" cy="231.18" r="8.67"/><circle class="cls-7" cx="180.6" cy="231.18" r="8.67"/><circle class="cls-7" cx="204.94" cy="231.18" r="8.67"/><circle class="cls-7" cx="229.27" cy="231.18" r="8.67"/><circle class="cls-7" cx="253.6" cy="231.18" r="8.67"/><circle class="cls-7" cx="277.94" cy="231.18" r="8.67"/><circle class="cls-7" cx="302.27" cy="231.18" r="8.67"/><circle class="cls-7" cx="326.6" cy="231.18" r="8.67"/><circle class="cls-7" cx="350.94" cy="231.18" r="8.67"/><circle class="cls-7" cx="375.27" cy="231.18" r="8.67"/><circle class="cls-7" cx="399.6" cy="231.18" r="8.67"/><circle class="cls-7" cx="423.94" cy="231.18" r="8.67"/><circle class="cls-7" cx="83.27" cy="158.51" r="8.67"/><circle class="cls-7" cx="107.6" cy="158.51" r="8.67"/><circle class="cls-7" cx="131.94" cy="158.51" r="8.67"/><circle class="cls-7" cx="156.27" cy="158.51" r="8.67"/><circle class="cls-7" cx="180.6" cy="158.51" r="8.67"/><circle class="cls-7" cx="204.94" cy="158.51" r="8.67"/><circle class="cls-7" cx="229.27" cy="158.51" r="8.67"/><circle class="cls-7" cx="253.6" cy="158.51" r="8.67"/><circle class="cls-7" cx="277.94" cy="158.51" r="8.67"/><circle class="cls-7" cx="302.27" cy="158.51" r="8.67"/><circle class="cls-7" cx="326.6" cy="158.51" r="8.67"/><circle class="cls-7" cx="350.94" cy="158.51" r="8.67"/><circle class="cls-7" cx="375.27" cy="158.51" r="8.67"/><circle class="cls-7" cx="399.6" cy="158.51" r="8.67"/><circle class="cls-7" cx="423.94" cy="158.51" r="8.67"/><circle class="cls-7" cx="448.27" cy="231.18" r="8.67"/><circle class="cls-7" cx="58.94" cy="158.51" r="8.67"/><circle class="cls-7" cx="448.27" cy="207.85" r="8.67"/><circle class="cls-7" cx="448.27" cy="158.51" r="8.67"/><rect class="cls-5" x="26.25" y="255.18" width="457.96" height="18" rx="3.4"/><path style="fill:#db4f45" d="M67.6 273.18h375.13v14.46H67.6z"/><path class="cls-5" d="M98.43 298.64h64.5a4 4 0 0 1 4 4v113.45h-72.5V302.64a4 4 0 0 1 4-4z"/><path class="cls-9" d="M158.8 312.58v58.12a3.93 3.93 0 0 1-3.93 3.94h-48.38a3.92 3.92 0 0 1-3.93-3.94v-58.12a3.93 3.93 0 0 1 3.93-3.94h48.38a3.93 3.93 0 0 1 3.93 3.94z"/><path class="cls-10" d="m142.97 308.64-40.41 40.41v-9.9l30.51-30.51h9.9zM158.8 317.65v9.9l-47.09 47.09h-5.22a4 4 0 0 1-3.13-1.55z"/><rect class="cls-2" x="102.56" y="380.14" width="56.24" height="9.5" rx="3.43"/><path class="cls-5" d="M180.18 298.64h64.5a4 4 0 0 1 4 4v113.45h-72.5V302.64a4 4 0 0 1 4-4z"/><path class="cls-9" d="M240.55 312.58v58.12a3.93 3.93 0 0 1-3.93 3.94h-48.38a3.92 3.92 0 0 1-3.93-3.94v-58.12a3.93 3.93 0 0 1 3.93-3.94h48.38a3.93 3.93 0 0 1 3.93 3.94z"/><path class="cls-10" d="m224.72 308.64-40.41 40.41v-9.9l30.51-30.51h9.9zM240.55 317.65v9.9l-47.09 47.09h-5.22a4 4 0 0 1-3.13-1.55z"/><rect class="cls-2" x="184.31" y="380.14" width="56.24" height="9.5" rx="3.43"/><path class="cls-5" d="M261.94 298.64h64.5a4 4 0 0 1 4 4v113.45h-72.5V302.64a4 4 0 0 1 4-4z"/><path class="cls-9" d="M322.31 312.58v58.12a3.93 3.93 0 0 1-3.93 3.94H270a3.92 3.92 0 0 1-3.93-3.94v-58.12a3.93 3.93 0 0 1 3.93-3.94h48.38a3.93 3.93 0 0 1 3.93 3.94z"/><path class="cls-10" d="m306.48 308.64-40.41 40.41v-9.9l30.51-30.51h9.9zM322.31 317.65v9.9l-47.09 47.09H270a4 4 0 0 1-3.13-1.55z"/><rect class="cls-2" x="266.07" y="380.14" width="56.24" height="9.5" rx="3.43"/><path class="cls-5" d="M343.69 298.64h64.5a4 4 0 0 1 4 4v113.45h-72.5V302.64a4 4 0 0 1 4-4z"/><path class="cls-9" d="M404.06 312.58v58.12a3.93 3.93 0 0 1-3.93 3.94h-48.38a3.92 3.92 0 0 1-3.93-3.94v-58.12a3.93 3.93 0 0 1 3.93-3.94h48.38a3.93 3.93 0 0 1 3.93 3.94z"/><path class="cls-10" d="m388.23 308.64-40.41 40.41v-9.9l30.51-30.51h9.9zM404.06 317.65v9.9L357 374.64h-5.22a4 4 0 0 1-3.13-1.55z"/><rect class="cls-2" x="347.82" y="380.14" width="56.24" height="9.5" rx="3.43"/><path d="M75.54 86.64h358.53a8.23 8.23 0 0 1 8.23 8.23v47.64h-375V94.87a8.23 8.23 0 0 1 8.24-8.23z" style="fill:#4f4f74"/><rect class="cls-12" x="55.81" y="98.52" width="398" height="8.67" rx="4.33"/><rect class="cls-12" x="55.81" y="119.85" width="398" height="8.67" rx="4.33"/><path class="cls-13" d="M125.76 180.07h5.17v10.77h-5.17q-2.19-5.81-7.62-5.8a8 8 0 0 0-6.78 3.05 11.86 11.86 0 0 0-2.3 7.32 10.53 10.53 0 0 0 2.43 7.22 7.87 7.87 0 0 0 6.19 2.75 7.77 7.77 0 0 0 5.38-2.08 10.62 10.62 0 0 0 3.12-5.8l6 2.86Q128.76 211 117.1 211q-8.23 0-12.42-4.44a15.72 15.72 0 0 1-4.19-11.23 16.15 16.15 0 0 1 2.18-8.46 14.1 14.1 0 0 1 5.85-5.46 17.92 17.92 0 0 1 8.08-1.83 14.48 14.48 0 0 1 9.16 2.86zM156.9 210.64v-5.17h4.63v-20.23h-4.63v-5.17h17.27v5.17h-4.68v20.23h4.68v5.17zM198.82 210.64v-5.17h4.09v-20.23h-4.09v-5.17h12.84l11.24 19.06v-13.89h-4v-5.17h13.71v5.17h-4.29v25.62h-6.81l-13.15-22.66v17.27h3.84v5.17zM257.25 210.64v-5.17h3.67v-20.23h-3.67v-5.17h26.93v9.69h-5.84v-4.52h-9.47v7h7.65v5.16h-7.65v8h9.47v-4.5h5.84v9.74zM309.5 210.64v-5.17h3.95v-20.23h-3.95v-5.17h15.33l6.7 17.91 6.75-17.91h15.62v5.17H350v20.23h3.95v5.17h-15.43v-5.17h3.69v-20.23h-.72l-9.49 25.4h-3.3l-9.58-25.4h-.72v20.23h4v5.17zM409.12 205.47v5.17h-15v-5.17H398l-1.45-5.25h-7.93l-1.62 5.25h4.09v5.17h-13.54v-5.17h3.78l5.95-20.23h-4.07v-5.17h20v5.17h-4.11l6.41 20.23zm-13.82-9.73-2.55-9.21-2.75 9.21z"/><path d="M455.77 416.09a256 256 0 0 1-399.54 0z" style="fill:#282d44"/></g></svg>
+                </figure>
+            </div>
+        </header>
+    </section>
+
+    <main>
+        <section id="highlights">
+            <div class="container">
+                <div class="row">
+                    <h2 class="section__title">
+                        Why choose <span class="gold">Cinema Central</span>
+                    </h2>
+                    <div class="highlight__wrapper">
+                        <div class="highlight">
+                            <div class="highlight__img">
+                                <i class="fas fa-bolt"></i>
+                            </div>
+                                <h3 class="highlight__subtitle">
+                                    Fast Downloads
+                                </h3>
+                                <p class="highlight__para">
+                                    Download movies for offline use at lighting speed.
+                                </p>
+                        </div>
+                        <div class="highlight">
+                            <div class="highlight__img">
+                               <i class="fa-solid fa-video"></i>
+                            </div>
+                                <h3 class="highlight__subtitle">
+                                    20,000+ Movies
+                                </h3>
+                                <p class="highlight__para">
+                                    Cinema Central has movies in all genres.
+                                </p>
+                        </div>
+                        <div class="highlight">
+                            <div class="highlight__img">
+                                <i class="fas fa-tags"></i>
+                            </div>
+                                <h3 class="highlight__subtitle">
+                                    Affordable
+                                </h3>
+                                <p class="highlight__para">
+                                   Best prices on new releases and free downloads.
+                                </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="features">
+            <div class="container">
+                <div class="row">
+                    <h2 class="section__title-2">
+                        Featured <span class="gold">Movies</span>
+                    </h2>
+                    <div class="books">
+                        <div class="book">
+                            <figure class="book__img--wrapper">
+                                <img src="./assets/Extraction.png" alt="">
+                            </figure>
+                            <div class="book__title">Extraction
+                            </div>
+                            <div class="book__ratings">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <div class="book__price">
+                                <span class="book__price--normal">$19.99</span> $9.99
+                            </div>
+                        </div>
+                        <div class="book">
+                            <figure class="book__img--wrapper">
+                                <img src="./assets/One Battle.png" alt="">
+                            </figure>
+                            <div class="book__title">One Battle After Another
+                            </div>
+                            <div class="book__ratings">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <div class="book__price">
+                                <span class="book__price--normal">$19.99</span> $9.99
+                            </div>
+                        </div>                    
+                        <div class="book">
+                            <figure class="book__img--wrapper">
+                                <img src="./assets/The Long Walk.png" alt="">
+                            </figure>
+                            <div class="book__title">The long Walk
+                            </div>
+                            <div class="book__ratings">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <div class="book__price">
+                                <span class="book__price--normal">$19.99</span> $9.99
+                            </div>
+                        </div>                
+                        <div class="book">
+                            <figure class="book__img--wrapper">
+                                <img src="./assets/The Strangers.png" alt="">
+                            </figure>
+                            <div class="book__title">The Strangers
+                            </div>
+                            <div class="book__ratings">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <div class="book__price">
+                                <span class="book__price--normal">$19.99</span> $9.99
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="latest__releases">
+            <div class="container">
+                <div class="row">
+                    <h2 class="section__title-2">
+                        Latest <span class="gold">Releases</span>
+                    </h2>
+                    <div class="books">
+                     <div class="book">
+                            <figure class="book__img--wrapper">
+                                <img src="./assets/warefare.png" alt="">
+                            </figure>
+                            <div class="book__title">Warfare
+                            </div>
+                            <div class="book__ratings">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <div class="book__price">
+                                <span class="book__price">$24.99</span>
+                            </div>
+                        </div>
+                         <div class="book">
+                            <figure class="book__img--wrapper">
+                                <img src="./assets/Fantastic4.png" alt="">
+                            </figure>
+                            <div class="book__title">Fantastic 4
+                            </div>
+                            <div class="book__ratings">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <div class="book__price">
+                                <span class="book__price">$24.99</span>
+                            </div>
+                        </div>
+                         <div class="book">
+                            <figure class="book__img--wrapper">
+                                <img src="./assets/Superman.png" alt="">
+                            </figure>
+                            <div class="book__title">Superman
+                            </div>
+                            <div class="book__ratings">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <div class="book__price">
+                                <span class="book__price">$24.99</span> 
+                            </div>
+                        </div>
+                         <div class="book">
+                            <figure class="book__img--wrapper">
+                                <img src="./assets/Toxic.png" alt="">
+                            </figure>
+                            <div class="book__title">The Conjuring
+                            </div>
+                            <div class="book__ratings">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <div class="book__price">
+                                <span class="book__price">$24.99</span>
+                            </div>
+                        </div>
+                         <div class="book">
+                            <figure class="book__img--wrapper">
+                                <img src="./assets/The Roses.png" alt="">
+                            </figure>
+                            <div class="book__title">The Roses
+                            </div>
+                            <div class="book__ratings">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <div class="book__price">
+                                <span class="book__price">$24.99</span> 
+                            </div>
+                        </div>
+                         <div class="book">
+                            <figure class="book__img--wrapper">
+                                <img src="./assets/Weapons.png" alt="">
+                            </figure>
+                            <div class="book__title">Weapons
+                            </div>
+                            <div class="book__ratings">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <div class="book__price">
+                                <span class="book__price">$24.99</span>
+                            </div>
+                        </div>
+                         <div class="book">
+                            <figure class="book__img--wrapper">
+                                <img src="./assets/Caught Stealing.png" alt="">
+                            </figure>
+                            <div class="book__title">Caught Stealing
+                            </div>
+                            <div class="book__ratings">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <div class="book__price">
+                                <span class="book__price">$59.95</span> 
+                            </div>
+                        </div>
+                         <div class="book">
+                            <figure class="book__img--wrapper">
+                                <img src="./assets/28 Years Later.png" alt="">
+                            </figure>
+                            <div class="book__title">28 Years Later
+                            </div>
+                            <div class="book__ratings">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <div class="book__price">
+                                <span class="book__price">$59.95</span> 
+                            </div>
+                        </div>
+                </div>
+            </div>
+        </section>
+       <section id="explore">
+        <div class="container">
+            <div class="row row__column">
+                        <h2>Explore more <span class="gold">Movies</span></h2>
+                        <a href="#features">
+                            <button class="btn">Browse Books</button>                           
+                        </a>
+                </div>
+            </div>
+       </section>       
+    </main>
+    <footer class="footer">
+        <div class="container">
+            <div class="row row__column">
+                <a href="#">
+                    <figure class="footer__logo">
+                        <h1 class="footer__title">Cinema Central</h1>
+                    </figure>
+                </a>
+                <div class="footer__list">
+                    <a href="" class="footer__link">Home</a>
+                    <a href="" class="footer__link no-cursor">About</a>
+                    <a href="" class="footer__link">Books</a>
+                    <a href="" class="footer__link no-cursor">Contacts</a>
+                </div>
+                <div class="footer__copyright">Copyright &copy; 2021 Library
+                </div>
+            </div>
+        </div>              
+                </footer>
+</body>
+</html>
